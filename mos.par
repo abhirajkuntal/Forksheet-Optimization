@@ -1,0 +1,6 @@
+Scharfetter * SRH recombination lifetimes
+{ * tau=taumin+(taumax-taumin) / ( 1+(N/Nref )^gamma)
+* electrons holes
+taumin = 0.0000e+00, 0.0000e+00 # [s]
+taumax = 1.0000e-07, 1.0000e-07 # [s]
+}
